@@ -1,16 +1,69 @@
-# React + Vite
+# Proteksi Dokumen Identitas Digital
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplikasi web untuk menambahkan watermark pada dokumen identitas digital (misalnya KTP, KK, kartu pelajar) sebelum dikirim ke pihak lain.  
+Dibangun dengan **React** dan **HTML5 Canvas** dengan pemrosesan **sepenuhnya di sisi browser** (client-side only).
 
-Currently, two official plugins are available:
+> ⚠️ Privasi: Aplikasi ini **tidak menyimpan file di database** dan **tidak mengirim data ke server mana pun**.  
+> Semua proses watermarking dilakukan di perangkat pengguna.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## ✨ Fitur Utama
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Upload fleksibel**
+  - Drag & drop atau klik *Browse file*.
+  - Bisa ganti dokumen kapan saja.
 
-## Expanding the ESLint configuration
+- **Mode watermark**
+  1. **Pola diagonal (default)**  
+     Teks watermark diulang secara diagonal seperti pattern, cocok untuk proteksi menyeluruh.
+  2. **Satu baris di tengah**  
+     Watermark sederhana di tengah dokumen.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Teks dinamis**
+  - Template teks: `digunakan untuk <entity> pada tgl <date>`.
+  - Input `entity` (misal: *Bank ABC*, *HRD PT XYZ*).
+  - Input `date` (otomatis hari ini, bisa diubah).
+
+- **Pengaturan tampilan**
+  - Kerapatan pattern diagonal.
+  - Opacity (transparansi) watermark.
+  - Font family (Arial/Helvetica/Times New Roman), ukuran, warna, outline.
+
+- **Preview interaktif**
+  - Lihat dokumen dengan/ tanpa watermark.
+  - Semua perubahan langsung terlihat di preview.
+
+- **Download hasil**
+  - Dokumen hasil watermark dapat diunduh sebagai gambar (PNG/JPEG).
+
+---
+
+## 🛠️ Teknologi
+
+- [React](https://react.dev/)
+- HTML5 Canvas (`CanvasRenderingContext2D`)
+- JavaScript
+- Vite (dev server & build)
+
+---
+
+## 🚀 Cara Menjalankan Secara Lokal
+
+```bash
+# clone repo
+git clone https://github.com/fajrianwarf/image-watermark.git
+cd image-watermark
+
+# install dependencies
+npm install
+
+# jalanin di mode development
+npm run dev
+
+# build untuk production
+npm run build
+
+## 📚 Dokumen Pendukung
+  - `docs/Proposal-ICT-Literacy.pdf` – Proposal awal proyek (latar belakang, metode, jadwal).
+  - [Figma](https://www.figma.com/design/vOjtpnf7OJFy38JBvtIGsO/UTS-ICT-Literacy?node-id=1-4&t=qxqcsVPPIg1marWK-1)
