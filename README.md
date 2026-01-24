@@ -63,7 +63,7 @@ npm run dev
 
 # build untuk production
 npm run build
-
+```
 ## 📚 Dokumen Pendukung
-  - `docs/Proposal-ICT-Literacy.pdf` – Proposal awal proyek (latar belakang, metode, jadwal).
+  - [Proposal ICT Literacy](./docs/proposal.pdf) – Proposal awal proyek (latar belakang, metode, jadwal).
   - [Figma](https://www.figma.com/design/vOjtpnf7OJFy38JBvtIGsO/UTS-ICT-Literacy?node-id=1-4&t=qxqcsVPPIg1marWK-1)
